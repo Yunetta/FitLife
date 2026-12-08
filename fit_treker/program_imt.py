@@ -19,7 +19,7 @@ while True:
 while True:
     weight_input = input("Укажи, пожалуйста, свой вес в килограммах (например, 58): ")
     try:
-        weight = int(weight_input)
+        weight = float(weight_input)
         break
     except ValueError:
         print("Ошибка: введи корректное целое число.")

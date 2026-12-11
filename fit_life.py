@@ -36,6 +36,6 @@ water_l = water_ml / 1000
 water_norm = round(water_l, 1)
 
 # 4. Вывод
-print(f"Имя: {user_name}, Возраст: {age}, ИМТ: {bmi_rounded}, " 
+print(f"Имя: {user_name}, Возраст: {age}, ИМТ: {bmi_rounded}, "
       f"Рекомендованная норма воды в сутки: {water_norm} литров")
 print("Расчет окончен. Будьте здоровы!")

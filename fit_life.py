@@ -1,5 +1,3 @@
-# Проект FitLife - MVP версия 1.0
-
 # 1. Знакомство
 user_name = input("Как тебя зовут? ")
 print("Привет,", user_name, "и добро пожаловать в общество здоровых людей.")
@@ -31,11 +29,15 @@ bmi = weight / (user_height ** 2)
 bmi_rounded = round(bmi, 1)
 
 # Подсчет воды:
-water_ml = weight * 30
-water_l = water_ml / 1000
+WATER_PER_KG = 30
+WATER_COEFFICIENT = 1000
+water_ml = weight * WATER_PER_KG
+water_l = water_ml / WATER_COEFFICIENT
 water_norm = round(water_l, 1)
 
 # 4. Вывод
-print(f"Имя: {user_name}, Возраст: {age}, ИМТ: {bmi_rounded}, "
-      f"Рекомендованная норма воды в сутки: {water_norm} литров")
+print(
+    f"Имя: {user_name}, Возраст: {age}, ИМТ: {bmi_rounded}, "
+    f"Рекомендованная норма воды в сутки: {water_norm} литров"
+)
 print("Расчет окончен. Будьте здоровы!")

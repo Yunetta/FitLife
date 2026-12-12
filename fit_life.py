@@ -39,5 +39,5 @@ water_norm = round(water_l, 1)
 print(f"""
 Имя: {user_name}, Возраст: {age}, ИМТ: {bmi_rounded},
 Рекомендованная норма воды в сутки: {water_norm} литров
-""") 
+""")
 print("Расчет окончен. Будьте здоровы!")

@@ -36,8 +36,8 @@ water_l = water_ml / WATER_COEFFICIENT
 water_norm = round(water_l, 1)
 
 # 4. Вывод
-print(
-    f"Имя: {user_name}, Возраст: {age}, ИМТ: {bmi_rounded}, "
-    f"Рекомендованная норма воды в сутки: {water_norm}, литров."
-)
+print(f"""
+Имя: {user_name}, Возраст: {age}, ИМТ: {bmi_rounded},
+Рекомендованная норма воды в сутки: {water_norm} литров
+""") 
 print("Расчет окончен. Будьте здоровы!")
